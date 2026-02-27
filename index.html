@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Mini Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Portofolio.</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn-nav">Hire Me</a>
+            <div class="burger" id="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-text">
+            <h1>Welcome to My Universe</h1>
+            <p>Perkenalkan, saya Ni Kadek Putri Pebriani, seorang pribadi kreatif dan analitis yang akrab disapa Putri. Lahir di Palu pada 8 Februari 2005, saya mengombinasikan estetika dalam UI/UX Design Web dengan ketajaman logika melalui peramalan berbasis data untuk menciptakan solusi digital yang tepat sasaran. Tak hanya berkutat di depan layar, saya memiliki jiwa kewirausahaan yang kuat melalui hobi memasak yang saya transformasikan menjadi strategi marketing dan penjualan yang efektif. Bagi saya, memadukan seni desain dengan akurasi data adalah kunci untuk menciptakan pengalaman pengguna yang tak terlupakan sekaligus menguntungkan secara bisnis.</p>
+        </div>
+        <div class="hero-image">
+            <img src="images/profilePutri1.png" alt="Profile Picture">
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>Keahlian Saya</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>UI/UX Design</h3>
+                <p>Figma & Prototyping</p>
+                <img src="images/uiux.png" alt="Figma Logo" class="skill-img">
+            </div>
+            <div class="skill-card">
+                <h3>Marketing</h3>
+                <p>Branding & Digital Marketing</p>
+                <img src="images/marketing.png" alt="Marketing Icon" class="skill-img">
+            </div>
+            <div class="skill-card">
+                <h3>Forecasting Analyst</h3>
+                <p>Analyst & Forecasting Data</p>
+                <img src="images/forecasting.png" alt="Data Analysis Icon" class="skill-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta-section">
+        <h2>Mari Berkolaborasi!</h2>
+        <p>Punya ide proyek sistem informasi atau butuh desain antarmuka? Mari wujudkan bersama.</p>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Hubungi Saya</h2>
+        <form id="contactForm" class="form-container">
+            <div class="input-group">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" name="nama" required>
+            </div>
+            <div class="input-group">
+                <label for="no_hp">Nomer HP</label>
+                <input type="tel" id="no_hp" name="no_hp" required>
+            </div>
+            <div class="input-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="input-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <div class="btn-group">
+                <button type="submit" class="btn-submit">Submit</button>
+                <button type="reset" class="btn-reset">Reset</button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+    <div id="popup" class="popup-overlay hidden">
+        <div class="popup-content">
+            <h3 id="popup-title">Status</h3>
+            <p id="popup-message">Pesan berhasil dikirim!</p>
+            <button id="close-popup" class="btn-submit">Tutup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

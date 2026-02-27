@@ -58,7 +58,6 @@ header {
     position: absolute;
     width: 0;
     height: 2px;
-    background-color: var(--text-light);
     left: 0;
     bottom: 0;
     background-color: #f59f00;
@@ -286,6 +285,20 @@ footer {
     
     .burger {
         display: flex;
+    }
+
+    .nav-links.active{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 70px; /* Jarak dari atas navbar */
+        right: 0;
+        background-color: var(--primary-color);
+        width: 100%;
+        text-align: center;
+        padding: 1rem 0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        gap: 1.5rem;
     }
 
     .hero-section {
